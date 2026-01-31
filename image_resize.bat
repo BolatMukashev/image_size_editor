@@ -1,0 +1,1 @@
+C:\Users\Astana\Desktop\MyPrograms\image_size_editor\.venv\Scripts\python.exe C:\Users\Astana\Desktop\MyPrograms\image_size_editor\main.py
